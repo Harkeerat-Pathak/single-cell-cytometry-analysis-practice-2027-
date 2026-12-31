@@ -33,4 +33,15 @@ In simple words: FCS is the file that stores the measurements collected when cel
 
 ![Import library](flow_cycometry.png)
 
+## Step 4: Read the FCS file and looking at number of events and parameters
+
+![Import library](code_1.png)
+
+![Import library](code_2.png)
+
+This means:
+- 2,739 events (rows).
+- 35 parameters (columns).
+- Each event has 35 recorded measurements.
+
 
