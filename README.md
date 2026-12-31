@@ -6,3 +6,9 @@ Python practice project exploring high-dimensional single-cell cytometry data, v
 
 In your Colab notebook, click the first empty code cell and paste:
 
+![Libraries Loading](pip.jpg)
+
+## Step 2 — Import the libraries
+Create a new code cell in Google Colab and run:
+
+![Import library](import_lib.jpg)
