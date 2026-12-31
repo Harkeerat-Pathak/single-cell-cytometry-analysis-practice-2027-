@@ -31,4 +31,4 @@ First, understand flow cytometry:
 - These measurements help researchers understand the characteristics of cells.
 In simple words: FCS is the file that stores the measurements collected when cells pass through a flow cytometer.
 
-! (flow cycometry.png)
+![Import library](flow cycometry.png)
